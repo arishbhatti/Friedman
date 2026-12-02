@@ -7,7 +7,10 @@ Description: A simple package meant to assist with exploring variable relationsh
              This package includes functions for identifying correlations, locating relationships within data based on correlation strength,
              creating scatter plots, and examining results.
 Depends: R (>= 3.1.2)
-Imports: ggplot2, rlang
+Imports: 
+    ggplot2,
+    rlang,
+    stats
 License: MIT + file LICENSE
 LazyData: false
 Config/roxygen2/version: 8.1.1
