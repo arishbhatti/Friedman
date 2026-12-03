@@ -4,12 +4,11 @@ Version: 0.0.0.9000
 Authors@R: 
     person("Arish", "Bhatti", email = "arish.bhatti@gmail.com", role = c("aut", "cre"))
 Description: A simple package meant to assist with exploring variable relationships within datasets.
-             This package includes functions for identifying correlations, locating relationships within data based on correlation strength,
-             creating scatter plots, and examining results.
-Depends: R (>= 3.1.2)
+             This package includes functions for identifying correlations, organizing relationships within data based on correlation strength,
+             creating bar plots, and examining results.
+Depends: R (>= 4.1.0)
 Imports: 
     ggplot2,
-    rlang,
     stats
 License: MIT + file LICENSE
 LazyData: false
